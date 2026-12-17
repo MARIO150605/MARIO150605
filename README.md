@@ -31,7 +31,7 @@
 ---
 
 ### 📊 GitHub Stats
-![Stats](https://ghstats.dev/api/card?username=mario150605&theme=tokyonight)
+![Stats](https://github-stats-extended.vercel.app/api?username=mario150605&theme=tokyonight)
 ![Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mario150605&theme=tokyonight)
 
 ---
@@ -45,5 +45,5 @@
 
 ### 🏆 Trophies
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mario150605&theme=onedark" />
+  <img src="https://gitshine.com/trophy?username=mario150605&theme=onedark" />
 </p>
