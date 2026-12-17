@@ -8,9 +8,9 @@
 ---
 
 ### 🚀 About Me
-- 🎓 Student   
-- 🌱 Currently learning  
-- ⚡ Interested in backend & systems  
+- 🎓 Computer Science Student at University of Valladolid  
+- 🌱 Always learning and building new things
+- ⚡ Interested in backend & systems programming  
 
 ---
 
@@ -23,9 +23,13 @@
   <img src="https://img.shields.io/badge/Git-VersionControl-orange?style=for-the-badge&logo=git" />
   <img src="https://img.shields.io/badge/MIPS-Assembly-purple?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Bash-Scripting-grey?style=for-the-badge&logo=gnu-bash" />
-  <img src="https://img.shields.io/badge/SQL-Database-blue?style=for-the-badge&logo=mysql" />
   <img src="https://img.shields.io/badge/Packet%20Tracer-Cisco-blue?style=for-the-badge&logo=cisco" />
   <img src="https://img.shields.io/badge/Bruno-API%20Client-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Oracle%20SQL-Database-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-Language-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS-Styles-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-Language-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Microsoft%20Azure-Cloud-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 </p>
 
 ---
@@ -47,3 +51,4 @@
 <p align="center">
   <img src="https://gitshine.com/trophy?username=mario150605&theme=onedark" />
 </p>
+
